@@ -1,6 +1,5 @@
-openjij>=0.0.15
 numpy>=1.24
 pandas>=2.0
 streamlit>=1.24
 plotly>=5.15
-yfinance>=0.2.18
+pygad>=3.0
